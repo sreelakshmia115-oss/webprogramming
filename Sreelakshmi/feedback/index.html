@@ -1,0 +1,21 @@
+<!DOCTYPE html> 
+<html> 
+<head><title>Student Feedback</title></head> 
+<body> 
+  <h2>Student Feedback Form</h2> 
+  <form action="submit.php" method="post"> 
+    Name: <input type="text" name="name" required><br><br> 
+    Subject: <select name="subject"> 
+      <option>Web Technology</option> 
+      <option>Database Systems</option> 
+      <option>Java Programming</option> 
+    </select><br><br> 
+    Rating (1-5): <input type="number" name="rating" min="1" max="5" 
+required><br><br> 
+    Comments:<br> 
+    <textarea name="comments" rows="4" cols="40" required></textarea><br><br> 
+    <input type="submit" value="Submit Feedback"> 
+  </form> 
+  <p><a href="view.php">View all feedback</a></p> 
+</body> 
+</html> 
